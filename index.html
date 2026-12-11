@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PSDA-ARENA</title>
+<meta name="claude:search" content="Laboratorium interaktif struktur data dan algoritma bergaya Neo-Brutalist. Pengguna menjalankan stack, queue, linked list, sorting, searching, binary search tree, BFS, DFS dan Dijkstra langkah demi langkah dengan pseudocode dan inspektor memori. Mirip VisuAlgo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header><h1>PSDA-ARENA / Lab Praktikum Interaktif</h1>
+<div><span class="badge" id="big">BIG-O: -</span> <button id="qz" onclick="toggleQuiz()">MODE KUIS: OFF</button></div></header>
+<div class="box" id="nav"><button onclick="setup(1)">1. Struktur Linear</button><button onclick="setup(2)">2. Sorting dan Search</button><button onclick="setup(3)">3. Binary Search Tree</button><button onclick="setup(4)">4. Graf dan Lintasan</button></div>
+<main>
+<section><div class="box"><div id="inp"></div></div>
+<div class="box"><h3>Panggung visualisasi</h3><div id="stage"></div></div>
+<div class="box ctl"><button onclick="prev()">⏮ Mundur</button><button onclick="reset()">Reset</button><button onclick="next()" style="font-size:16px">⏭ MAJU SATU LANGKAH (Spasi)</button><button onclick="auto()" id="ap">▶ Putar otomatis</button><button onclick="fin()">⚡ Selesai</button>
+<label class="mono" style="font-size:13px;margin-left:8px">Kecepatan <select id="sp"><option value="2">0.5x</option><option value="1" selected>1x</option><option value="0.5">2x</option><option value="0.25">4x</option></select></label></div></section>
+<aside>
+<div class="box"><h3>Inspektor memori</h3><pre id="mem"></pre><div class="mono" style="font-size:13px">Perbandingan (C): <b id="cc">0</b> | Swap (S): <b id="ss">0</b></div></div>
+<div class="box"><h3>Pseudocode langsung</h3><div id="pc"></div></div>
+<div class="box" id="nar"></div>
+</aside></main>
+<script src="js/core.js"></script>
+<script src="js/zona1.js"></script>
+<script src="js/zona2.js"></script>
+<script src="js/zona3.js"></script>
+<script src="js/zona4.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body></html>
