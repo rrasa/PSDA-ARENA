@@ -4,9 +4,7 @@ Laboratorium praktikum interaktif untuk mata kuliah **Pengantar Struktur Data da
 
 Berjalan sepenuhnya di browser (client-side). Tanpa server, tanpa build, tanpa dependensi.
 
-<!-- Tambahkan tangkapan layar di sini:
-![Tampilan PSDA-ARENA](docs/screenshot.png)
--->
+Coba jalankan BFS dan DFS pada graf yang sama. Catat urutan simpul yang dikunjungi, lalu bandingkan isi antrean BFS dengan tumpukan DFS pada langkah pertama ketika urutannya berbeda.
 
 ## Fitur
 
@@ -32,8 +30,8 @@ Berjalan sepenuhnya di browser (client-side). Tanpa server, tanpa build, tanpa d
 ## Menjalankan
 
 ```bash
-git clone https://github.com/<username>/psda-arena.git
-cd psda-arena
+git clone https://github.com/rrasa/PSDA-ARENA.git
+cd PSDA-ARENA
 ```
 
 Lalu buka `index.html` di browser. Tidak perlu `npm install`. Koneksi internet hanya dipakai untuk memuat Google Fonts (Space Grotesk dan JetBrains Mono).
@@ -43,7 +41,7 @@ Untuk hosting gratis, aktifkan **GitHub Pages** (Settings, Pages, pilih branch `
 ## Struktur proyek
 
 ```
-psda-arena/
+PSDA-ARENA/
 ├── index.html        # Kerangka UI
 ├── css/
 │   └── style.css     # Desain Neo-Brutalist
